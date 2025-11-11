@@ -1,0 +1,10 @@
+Daily Calorie Tracker Report
+----------------------------
+Breakfast: 700.0
+Brunch: 700.0
+Dinner: 800.0
+
+Total: 2200.0
+Average: 733.33
+Limit: 2000.0
+You have exceeded your daily limit!

@@ -1,0 +1,83 @@
+Sample Run 1
+
+How many meals did you have today? 4
+Enter meal 1 name: Oats
+Enter calories for Oats: 660
+Enter meal 2 name: Breakfast
+Enter calories for Breakfast: 400
+Enter meal 3 name: Snack
+Enter calories for Snack: 320
+Enter meal 4 name: Dinner
+Enter calories for Dinner: 570
+
+Enter your daily calorie limit: 1900
+
+------ Daily Summary ------
+Meal Name       Calories
+---------------------------
+Oats            660.0
+Breakfast               400.0
+Snack           320.0
+Dinner          570.0
+---------------------------
+Total:          1950.0
+Average:        487.50
+You have exceeded your daily limit!
+
+Do you want to save this report? (yes/no): no
+
+Thank you for using the tracker!
+
+
+Sample Run 2 
+
+How many meals did you have today? 3
+Enter meal 1 name: Breakfast
+Enter calories for Breakfast: 700
+Enter meal 2 name: Brunch  
+Enter calories for Brunch: 700
+Enter meal 3 name: Dinner
+Enter calories for Dinner: 800
+
+Enter your daily calorie limit: 2000
+
+------ Daily Summary ------
+Meal Name       Calories
+---------------------------
+Breakfast               700.0
+Brunch          700.0
+Dinner          800.0
+---------------------------
+Total:          2200.0
+Average:        733.33
+You have exceeded your daily limit!
+
+Do you want to save this report? (yes/no): yes
+Report saved to calorie_log.txt
+
+Sample Run 3
+
+How many meals did you have today? 3
+Enter meal 1 name: Breakfast
+Enter calories for Breakfast: 650
+Enter meal 2 name: Snack
+Enter calories for Snack: 330
+Enter meal 3 name: Dinner
+Enter calories for Dinner: 590
+
+Enter your daily calorie limit: 2100
+
+------ Daily Summary ------
+Meal Name       Calories
+---------------------------
+Breakfast               650.0
+Snack           330.0
+Dinner          590.0
+---------------------------
+Total:          1570.0
+Average:        523.33
+You are within your daily limit.
+
+Do you want to save this report? (yes/no): no
+
+Thank you for using the tracker!
